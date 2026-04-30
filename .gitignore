@@ -1,0 +1,5 @@
+models.zip
+*.pt
+coco2017_generated_edge_maps/
+coco2017_generated_edge_maps_sobel_grayscale/
+.DS_Store
